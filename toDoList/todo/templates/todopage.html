@@ -1,0 +1,34 @@
+<!-- prettier-ignore -->
+{% extends 'layout.html'%} 
+
+{% block title%} 
+TODO PAGE
+{% endblock%}
+
+{% block logout%}
+<a class="logout-btn" href="{% url 'users:logout'%}">logout</a>
+{% endblock%} {% block content %}
+<div class="todo-container">
+  <div class="sub-todo-container">
+    <form class="add-todo" method="POST" action="{% url 'todo:new_post'%}">
+      {% csrf_token %}
+      <input type="text" name="name" />
+      <button type="submit" class="todo-btn">Add to list</button>
+    </form>
+    <div class="list-container">
+      <h3 class="list-header">{{ request.user.username }} list</h3>
+      <ul id="tasks">
+        {% for todo in todos %}
+        <li>
+          <p>{{ todo.name }}</p>
+          <a class="btn" href="{% url 'todo:edit' todo.id %}">edit</a>
+          <a class="btn" href="{% url 'todo:delete' todo.id %}">delete</a>
+        </li>
+        {% empty %}
+        <li>no tasks yet.</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

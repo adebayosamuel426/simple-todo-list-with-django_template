@@ -1,0 +1,25 @@
+<!-- prettier-ignore -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %} TODO {% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+    {% comment %}
+    <script src="{% static 'js/main.js' %}"></script>
+    {% endcomment %}
+  </head>
+
+  <body>
+    <nav>
+      <a href="" class="logo">
+        <h2>ThingsIwantTodo</h2>
+      </a>
+      {% block logout %} {% endblock%}
+    </nav>
+    <main>{% block content %} {% endblock%}</main>
+  </body>
+</html>

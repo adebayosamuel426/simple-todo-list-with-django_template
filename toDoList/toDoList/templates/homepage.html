@@ -1,0 +1,22 @@
+<!-- prettier-ignore -->
+{% extends "layout.html" %} 
+{% block title %} Home {% endblock %} 
+
+{% block content %}
+<div class="container">
+  <div class="text">
+    <h2>Have so much on your bucket list you can add them here</h2>
+  </div>
+
+  <div class="logging">
+    <p>
+      click on register to register or login to login, if you already has an
+      account
+    </p>
+    <div class="logging-in">
+      <a href="/users/register"> register </a>
+      <a href="/users/login"> login </a>
+    </div>
+  </div>
+</div>
+{% endblock %}

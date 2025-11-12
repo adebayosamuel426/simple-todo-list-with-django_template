@@ -1,0 +1,35 @@
+<!-- prettier-ignore -->
+{% extends "layout.html" %} 
+{% block title %} 
+  register
+{% endblock %} 
+
+{% block content %}
+<div class="login-container">
+  <h2>You can register to start</h2>
+  {% csrf_token %}
+  <form action="" class="form" method="POST">
+    {% csrf_token %}
+    <div>
+      <label for="username">username</label>
+      <input type="text" name="username" id="username" required />
+    </div>
+    <div>
+      <label for="email">email</label>
+      <input type="email" name="email" id="email" required />
+    </div>
+    <div>
+      <label for="password">password</label>
+      <input type="password" name="password" id="password" required />
+    </div>
+    <button type="submit">register</button>
+  </form>
+  <div class="lower-text">
+    <p>
+      do you have an account? you can
+      <a href="/users/login" class="link-login">login</a>
+    </p>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #bef8fd;
+  text-align: left;
+  padding: 0;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  position: fixed;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+nav a,
+nav h2 {
+  text-decoration: none;
+  color: coral;
+  margin: 0.5rem 1rem;
+}
+
+nav .logout-btn {
+  background-color: #fff;
+  color: coral;
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+nav .logout-btn:hover {
+  background-color: coral;
+  color: #fff;
+}
+
+main {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.8),
+      rgba(255, 255, 255, 0.8)
+    ),
+    url("../media/todo.jpg") no-repeat center/cover;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  margin: 0;
+  top: 0;
+  left: 0;
+}
+
+.container {
+  padding: 1rem;
+  width: 100%;
+  text-align: center;
+  position: absolute;
+  left: 10%;
+  top: 30%;
+  transform: translateX(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0;
+}
+
+.logging {
+  z-index: 1000;
+  position: relative;
+  background-color: #bef8fd;
+  width: 60em;
+  padding: 2rem;
+  margin: 2rem;
+}
+
+.logging-in {
+  margin: 4rem 1rem;
+}
+
+.logging-in a {
+  background-color: aquamarine;
+  padding: 1rem;
+  border: none;
+  margin: 1rem 2rem;
+  cursor: pointer;
+  text-decoration: none;
+  z-index: 10000;
+}
+
+.logging-in a:hover {
+  color: #26a036;
+  background-color: #bef8fd;
+}
+
+.login-container {
+  background-color: #bef8fd;
+  margin: 1rem;
+  width: 60%;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, 30%);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 2px 0 2px 0 #91a2a2;
+}
+
+.login-container h2 {
+  text-align: center;
+  text-transform: capitalize;
+  color: #933f3f;
+}
+
+.login-container .form {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  align-items: center;
+  width: 100%;
+}
+
+.login-container .link-login {
+  text-decoration: none;
+}
+
+.login-container .form button {
+  padding: 0.2rem;
+  width: 60%;
+  font-size: medium;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(48, 14, 202);
+  background-color: #c2a0a0;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container .form button:hover {
+  transform: scale(1.2);
+}
+
+.login-container .form div {
+  width: 100%;
+  height: 4rem;
+}
+
+.login-container .form div label {
+  margin: 0 2rem;
+  font-size: large;
+  text-transform: capitalize;
+}
+
+.login-container .form div input {
+  font-size: large;
+  padding: 0.2rem;
+}
+
+.todo-container {
+  padding: 1rem;
+  width: 100%;
+  position: absolute;
+  left: 24%;
+  top: 20%;
+  transform: translateX(-50%, -50%);
+}
+
+.sub-todo-container {
+  background-color: #bef8fd;
+  width: 50vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1.5%;
+  border-radius: 1%;
+}
+
+.add-todo {
+  display: flex;
+  justify-content: space-between;
+  margin: 5% 0px;
+}
+
+.add-todo input {
+  width: 26em;
+  margin: 0 2rem;
+  height: 2rem;
+  font-size: large;
+  border-radius: 5px;
+  border-color: transparent;
+}
+
+.add-todo label {
+  margin: auto auto;
+}
+
+.add-todo label button {
+  background-color: transparent;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.list-container {
+  width: 50vw;
+  text-align: center;
+}
+
+.list-container .list-header {
+  text-transform: uppercase;
+}
+
+.list-container ul {
+  text-decoration: none;
+  padding: 1rem;
+}
+
+.list-container ul li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.list-container ul li p {
+  font-family: "Courier New", Courier, monospace;
+  margin: 1rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.list-container ul li .btn {
+  background: transparent;
+  border: none;
+  margin: 1rem;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.list-container ul li .btn:first-of-type {
+  color: blueviolet;
+}
+
+.list-container ul li .btn:first-of-type:hover {
+  color: rgb(226, 217, 43);
+}
+
+.list-container ul li .btn:nth-of-type(2) {
+  color: red;
+}
+
+.list-container ul li .btn:nth-of-type(2):hover {
+  color: rgb(205, 167, 183);
+}
+
+.todo-btn {
+  padding: 2px 6px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: chartreuse;
+  background-color: coral;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.todo-btn:hover {
+  color: coral;
+  background-color: chartreuse;
+}
